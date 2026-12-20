@@ -1,6 +1,7 @@
 # Tesseract at UB Mannheim
 
-I used Tesseract at the Mannheim University Library (UB Mannheim) to perform text recognition (OCR = optical character recognition)
+I used [Tesseract at the Mannheim University Library](https://www.bib.uni-mannheim.de/en/search/?q=tesseract) (UB Mannheim)
+to perform text recognition (OCR = optical character recognition)
 for historical German newspapers ([Allgemeine Preußische Staatszeitung](https://de.wikipedia.org/wiki/Allgemeine_Preu%C3%9Fische_Staatszeitung), [Deutscher Reichsanzeiger](https://de.wikipedia.org/wiki/Deutscher_Reichsanzeiger)). Older results with text from more than 700000 pages are available [online](https://digi.bib.uni-mannheim.de/periodika/en/imperial-gazette/ocr/).
 
 ## Tesseract installer for Windows
